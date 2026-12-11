@@ -3,8 +3,8 @@
 class Tailreach < Formula
   desc "Your Mac's screen in any browser on your Tailscale tailnet"
   homepage "https://tailreach.tanmaylabs.me"
-  url "https://github.com/TanmayDoesAI/tailreach/archive/refs/tags/v0.2.3.tar.gz"
-  sha256 "3091d47adc83b5129a26969e374f7df6278dab966ddc50b298d8a960731a8f99"
+  url "https://github.com/TanmayDoesAI/tailreach/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "4018133619f170b54cea63ebe82c88c30e86c98f210011382c7550081e4920f4"
   license "Apache-2.0"
   head "https://github.com/TanmayDoesAI/tailreach.git", branch: "main"
 
